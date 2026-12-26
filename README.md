@@ -2,7 +2,7 @@
 
 # 👑 Castro
 
-### S23 Ultra 刷机折腾中
+
 
 ![S23 Ultra](https://img.shields.io/badge/Galaxy_S23_Ultra-dm3q-blue?style=for-the-badge)
 ![One UI](https://img.shields.io/badge/One_UI-6.1.1-green?style=for-the-badge)
